@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Change Text and Style Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: bisque;
+      margin-top: 50px;
+    }
+
+    p {
+      color: darkblue;
+      font-size: 20px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .btn{
+        background-color: aquamarine;
+        color: black;
+        border-radius: 10px;
+        border: none;
+        padding: 17px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="heading">I haven't given you permission to leave.</h2>
+  <p id="para">Kill the boy</p>
+
+  <button class="btn" onclick="changeText()">Swipe</button>
+
+  <script>
+    function changeText() {
+
+      document.getElementById("heading").innerText = "With repect,your grace,I don't need your permission.I AM A KING.";
+
+      let heading = document.getElementById("heading");
+      heading.style.color = "red";
+      heading.style.fontSize = "28px";
+
+      let para = document.getElementById("para");
+      para.innerHTML = "and let the man be born.,";
+      para.style.color = "green";
+      para.style.fontSize = "22px";
+      para.style.fontStyle="italic";
+    }
+  </script>
+
+</body>
+</html>
